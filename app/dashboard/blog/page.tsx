@@ -296,7 +296,7 @@ export default function BlogPage() {
           </div>
       
 
-        {/* Blog Form */}
+        {/* Blog Form  push*/}
         <div className="bg-white rounded-2xl shadow-sm p-4 md:p-8">
           <h2 className="text-xl md:text-2xl font-semibold mb-6">
             {editingId
