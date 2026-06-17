@@ -124,7 +124,7 @@ export default function BlogPage() {
           </p>
         </div>
 
-            {/* Blog Table */}
+            {/* Blog Table  added */}
 {/* <div className="w-full bg-white rounded-2xl shadow-sm overflow-hidden">
   <div className="overflow-x-auto">
     <table className="w-full min-w-[700px]">
