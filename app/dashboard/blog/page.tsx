@@ -283,7 +283,7 @@ export default function BlogPage() {
               colSpan={4}
               className="text-center py-10 text-gray-500"
             >
-              No Blogs Found
+              Noo Blogs Found
             </td>
           </tr>
         )}
